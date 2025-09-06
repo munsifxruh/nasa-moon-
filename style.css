@@ -1,0 +1,14 @@
+body{
+    background-color: black;
+    color: white;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+   .moon{
+    width: 1000px;
+}
+img{
+    border-radius: 100%;
+    margin-left: 850px;
+    
+}

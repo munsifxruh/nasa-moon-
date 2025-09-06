@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NASA Entry Animation</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: black;
+      overflow: hidden;
+    }
+
+    .nasa {
+      font-family: Arial, sans-serif;
+      font-size: 5rem;
+      font-weight: bold;
+      color: white;
+      letter-spacing: 10px;
+      text-shadow: 0 0 20px #ff0000, 0 0 40px #ff4500, 0 0 80px #ff6347;
+      opacity: 0;
+      transform: scale(0.1) rotate(-30deg);
+      animation: entry 3s ease forwards;
+    }
+
+    @keyframes entry {
+      0% {
+        opacity: 0;
+        transform: scale(0.1) rotate(-30deg);
+        text-shadow: none;
+      }
+      50% {
+        opacity: 1;
+        transform: scale(1.2) rotate(0deg);
+        text-shadow: 0 0 50px #ff0000, 0 0 100px #ff4500;
+      }
+      100% {
+        opacity: 1;
+        transform: scale(1) rotate(0deg);
+        text-shadow: 0 0 20px #ff0000, 0 0 40px #ff4500, 0 0 80px #ff6347;
+      }
+    }
+  </style>
+  <style>    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: black;
+      overflow: hidden;
+    width: 100%;
+    }
+
+    .nasa1 {
+      font-family: Arial, sans-serif;
+      font-size: 5rem;
+      font-weight: bold;
+      color: white;
+      letter-spacing: 10px;
+      text-shadow: 0 0 20px #ff0000, 0 0 40px #ff4500, 0 0 80px #ff6347;
+      opacity: 0;
+      transform: scale(0.1) rotate(-30deg);
+      animation: entry 3s ease forwards;
+    }
+
+    @keyframes entry {
+      0% {
+        opacity: 0;
+        transform: scale(0.1) rotate(-30deg);
+        text-shadow: none;
+      }
+      50% {
+        opacity: 1;
+        transform: scale(1.2) rotate(0deg);
+        text-shadow: 0 0 50px #ff0000, 0 0 100px #ff4500;
+      }
+      100% {
+        opacity: 1;
+        transform: scale(1) rotate(0deg);
+        text-shadow: 0 0 20px #ff0000, 0 0 40px #ff4500, 0 0 80px #ff6347;
+      }
+    }</style>
+</head>
+<body>
+  <div class="nasa">NASA</div>
+  <a href="moon.html"<div class="nasa1">WORLD</div>
+  
+</body>
+</html>
